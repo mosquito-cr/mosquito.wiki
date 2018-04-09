@@ -8,6 +8,7 @@ Periodic jobs should be minimal and fast, but more important, they should be:
 
 1. [Idempotent](https://en.wikipedia.org/wiki/Idempotence) - should be resilient enough to be run at _any_ frequency, regardless of the requested interval.
 1. Immune to failure - no condition should exist in the job which leads to a broken application state.
+1. Self sufficient - any input required to complete the task must be acquired as part of the task run.
 
 ## Execution Frequency
 
