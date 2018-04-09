@@ -50,3 +50,22 @@ end
 ```
 
 [Retries can also be prevented](https://github.com/robacarp/mosquito/wiki/Job-Failures-and-Retries#per-job-retry-configuration) if desired.
+
+## Logs
+
+Each job provides a `log` method which can be used to output information which should be logged as part of a task. Usage is similar to `puts`. Mosquito prefixes log messages with the job name:
+
+```crystal
+class PutsJob < Mosquito::QueuedJob
+  def perform
+    puts "ohai background job"
+  end
+end
+```
+
+```diff
+2017-11-06 17:07:29 - Mosquito is buzzing...
+2017-11-06 17:07:51 - Running task puts_job<...> from puts_job
++2017-11-06 17:07:51 - [PutsJob] ohai background job
+2017-11-06 17:07:51 - task puts_job<...> succeeded, took 0.0 seconds
+```
