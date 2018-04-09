@@ -67,4 +67,4 @@ Granular configuration of the retry schedule is not available on a per-job basis
 
 ## Periodic jobs and retries
 
-By default scheduled jobs are not retried. Overriding this behavior is not recommended. Jobs which perform according to a schedule should be idempotent, fail-safe, and simple.
+By default periodic jobs are not retried. Overriding this behavior is not recommended. Jobs which perform according to a schedule should be idempotent, fail-safe, and simple.
