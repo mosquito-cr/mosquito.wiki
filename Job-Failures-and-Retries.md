@@ -1,4 +1,4 @@
-Jobs which fail are automatically scheduled for a retry later. The default retry algorithm is:
+In mosquito, jobs which fail are automatically scheduled for a retry later. The default retry algorithm is:
 
 - Retry at most 4 times
 - Delay 2^n seconds between retries, where n is the number of failed executions
@@ -14,7 +14,7 @@ mm:ss
 00:50 - job run #5 (no further retry)
 ```
 
-As this job runs, the log output will look something like this:
+As tasks created by this job run, the log output will look something like this:
 
 ```text
 Running task background_job<...> from background_job
@@ -33,7 +33,7 @@ Running task monitor_job<...> from monitor_job
 Failure: task monitor_job<...> failed, taking no discernible time at all and cannot be rescheduled
 ```
 
-The job failure and retry logic is defined by two methods in [task.cr](https://github.com/robacarp/mosquito/blob/master/src/mosquito/task.cr). These methods can easily be overridden application wide:
+The failure and retry logic is defined by two methods in [task.cr](https://github.com/robacarp/mosquito/blob/master/src/mosquito/task.cr). These methods can easily be overridden application wide:
 
 ```crystal
 module Mosquito
@@ -55,7 +55,7 @@ end
 
 ## Per-job retry configuration
 
-Job definitions can be configured to _never_ retry on failure by adding this method to the job definition:
+Job definitions can be configured to _never_ retry failed tasks by adding this method to the job definition:
 
 ```crystal
 def rescheduleable?
@@ -63,4 +63,4 @@ def rescheduleable?
 end
 ```
 
-Granular configuration of job retry schedule is not available on a per-job basis.
+Granular configuration of the retry schedule is not available on a per-job basis.
