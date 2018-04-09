@@ -33,8 +33,6 @@ Running task monitor_job<...> from monitor_job
 Failure: task monitor_job<...> failed, taking no discernible time at all and cannot be rescheduled
 ```
 
-Jobs which are not going to be retried after failure 
-
 The job failure and retry logic is defined by two methods in [task.cr](https://github.com/robacarp/mosquito/blob/master/src/mosquito/task.cr). These methods can easily be overridden application wide:
 
 ```crystal
