@@ -1,6 +1,6 @@
 ## Installation
 
-Follow installation steps [in the readme](https://github.com/robacarp/mosquito/blob/master/README.md), then add this file to your project as `src/worker.cr`:
+Follow installation steps [in the readme](https://github.com/robacarp/mosquito/blob/master/README.md#installation), then add this file to your project as `src/worker.cr`:
 
 ```crystal
 # require your application here
