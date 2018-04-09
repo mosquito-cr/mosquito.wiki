@@ -58,9 +58,9 @@ end
 Job definitions can be configured to _never_ retry on failure by adding this method to the job definition:
 
 ```crystal
-  def rescheduleable?
-    false
-  end
+def rescheduleable?
+  false
+end
 ```
 
 Granular configuration of job retry schedule is not available on a per-job basis.
