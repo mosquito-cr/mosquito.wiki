@@ -1,6 +1,6 @@
 ## Basics
 
-- [Terminology](/robacarp/mosquito/wiki/Home#Terminology)
+- [Terminology](/robacarp/mosquito/wiki/Home#terminology)
 
 ## Use
 
