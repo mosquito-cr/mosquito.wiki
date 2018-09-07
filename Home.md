@@ -1,4 +1,4 @@
-Mosquito terminology:
+## Terminology:
 
 **Job** - a collection of code which can be run several times, either on demand, scheduled for a specific time, or periodically. 
 
