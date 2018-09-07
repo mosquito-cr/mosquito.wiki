@@ -1,3 +1,3 @@
 ## Jobs
 
-[Periodic Job](/)
+[Periodic Job](/wiki/Periodic-Jobs)
