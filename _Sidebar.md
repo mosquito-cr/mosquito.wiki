@@ -1,3 +1,7 @@
+## Basics
+
+- [Terminology](/robacarp/mosquito/wiki/Terminology)
+
 ## Jobs
 
 - [Periodic Job](/robacarp/mosquito/wiki/Periodic-Jobs)
