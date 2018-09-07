@@ -2,7 +2,13 @@
 
 - [Terminology](/robacarp/mosquito/wiki/Terminology)
 
+## Use
+
+- [Basics](https://github.com/robacarp/mosquito/wiki/Usage:-vanilla-crystal)
+- [With Amber](robacarp/mosquito/wiki/Usage:-Amber)
+
 ## Jobs
 
 - [Periodic Job](/robacarp/mosquito/wiki/Periodic-Jobs)
 - [Queued Job](/robacarp/mosquito/wiki/Queued-jobs)
+- [Job Failures/Retries](/robacarp/mosquito/wiki/Job-Failures-and-Retries)
