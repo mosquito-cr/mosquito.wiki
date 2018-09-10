@@ -10,7 +10,7 @@ Nonetheless, it is best to keep your application logic in your application and s
 
 ```crystal
 class SendWelcomeEmailJob < Mosquito::QueuedJob
-  params(user : User | Nil)
+  params user : User
 
   def perform
     user.send_email
@@ -37,7 +37,7 @@ A job can also be failed manually with the `fail` method:
 
 ```crystal
 class SendWelcomeEmailJob < Mosquito::QueuedJob
-  params(user : User | Nil)
+  params user : User
 
   def perform
     if user.ready_to_welcome?
