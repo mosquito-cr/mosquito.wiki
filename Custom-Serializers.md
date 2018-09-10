@@ -27,3 +27,24 @@ class MyJob < Mosquito::QueuedJob
   end
 end
 ```
+
+***
+
+## ORM Serializers
+
+Using an ORM with potentially many classes makes the above steps monotonous and full of boilerplate code. Mosquito provides [modules which can be included](https://github.com/robacarp/mosquito/tree/master/src/mosquito/serializers) to make this task easier. 
+
+### Example: Granite
+
+```crystal
+class SendEmailJob < Mosquito::QueuedJob
+  include Mosquito::Serializers::Granite
+  serialize_granite_model User
+
+  param model : User
+
+  def perform
+    # ... 
+  end
+end
+```
