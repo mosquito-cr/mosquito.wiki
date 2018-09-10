@@ -13,3 +13,4 @@
 - [Queued Job](/robacarp/mosquito/wiki/Queued-jobs)
 - [Job Failures/Retries](/robacarp/mosquito/wiki/Job-Failures-and-Retries)
 - [Custom Serializers](/robacarp/mosquito/wiki/Custom-Serializers)
+  - [Serializing for ORMs](/robacarp/mosquito/wiki/Custom-Serializers#orm-serializers)
