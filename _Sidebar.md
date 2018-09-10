@@ -12,3 +12,4 @@
 - [Periodic Job](/robacarp/mosquito/wiki/Periodic-Jobs)
 - [Queued Job](/robacarp/mosquito/wiki/Queued-jobs)
 - [Job Failures/Retries](/robacarp/mosquito/wiki/Job-Failures-and-Retries)
+- [Custom Serializers](/robacarp/mosquito/wiki/Custom-Serializers)
