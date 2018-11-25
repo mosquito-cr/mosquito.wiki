@@ -58,7 +58,7 @@ Each job provides a `log` method which can be used to output information which s
 ```crystal
 class PutsJob < Mosquito::QueuedJob
   def perform
-    puts "ohai background job"
+    log "ohai background job"
   end
 end
 ```
