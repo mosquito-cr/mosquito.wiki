@@ -6,6 +6,9 @@ In order to teach Mosquito how to serialize and de-serialize custom classes, def
 class SpecialtyObject
   property name : String
   property value : Int32
+
+  def initialize(@name, @value)
+  end
 end
 
 class MyJob < Mosquito::QueuedJob
@@ -20,10 +23,8 @@ class MyJob < Mosquito::QueuedJob
   end
 
   def deserialize_specialty_object(raw : String) : SpecialtyObject
-    specialty = SpecialtyObject.new
     parts = raw.split "="
-    specialty.name = parts.first
-    specialty.value = parts.last
+    SpecialtyObject.new name: parts.first, value: parts.last
   end
 end
 ```
