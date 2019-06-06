@@ -4,7 +4,7 @@
 
 ## Use
 
-- [Basics](https://github.com/robacarp/mosquito/wiki/Usage:-vanilla-crystal)
+- [Basics](Usage:-vanilla-crystal)
 - [With Amber](robacarp/mosquito/wiki/Usage:-Amber)
 
 ## Jobs
