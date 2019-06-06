@@ -1,6 +1,6 @@
 ## Basics
 
-- [Terminology](wiki/Home#terminology)
+- [Terminology](wiki/Terminology)
 
 ## Use
 
