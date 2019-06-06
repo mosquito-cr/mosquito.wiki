@@ -12,5 +12,5 @@
 - [Periodic Job](wiki/Periodic-Jobs)
 - [Queued Job](wiki/Queued-jobs)
 - [Job Failures/Retries](wiki/Job-Failures-and-Retries)
-- [Custom Serializers](wiki/Custom-Serializers)
+- [Custom Serializers](/wiki/Custom-Serializers)
   - [Serializing for ORMs](wiki/Custom-Serializers#orm-serializers)
