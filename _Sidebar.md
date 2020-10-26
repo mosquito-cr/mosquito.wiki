@@ -14,3 +14,7 @@
 - [Job Failures/Retries](wiki/Job-Failures-and-Retries)
 - [Custom Serializers](wiki/Custom-Serializers)
   - [Serializing for ORMs](wiki/Custom-Serializers#orm-serializers)
+
+## Advanced
+
+- [Configuration](wiki/Advanced-Runner-Configuration)
