@@ -13,10 +13,11 @@ Add this file to your project as `src/worker.cr`:
 
 ```crystal
 require "../config/*"
-Granite::ORM.settings.logger = Mosquito::Base.logger
 
-# if not using Quartz, remove
-Quartz.config.logger         = Mosquito::Base.logger
+Mosquito.configure do |settings|
+  settings.redis_url = "redis://path-to-your-redis:6379"
+end
+
 Mosquito::Runner.start
 ```
 
