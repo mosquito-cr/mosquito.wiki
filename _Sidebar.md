@@ -11,6 +11,7 @@
 
 - [Periodic Job](/robacarp/mosquito/wiki/Periodic-Jobs)
 - [Queued Job](/robacarp/mosquito/wiki/Queued-jobs)
+  - [Job Parameters](/robacarp/mosquito/wiki/Job-Parameters)
 - [Job Failures/Retries](/robacarp/mosquito/wiki/Job-Failures-and-Retries)
 
 ## Advanced
