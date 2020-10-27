@@ -12,9 +12,9 @@ class SendEmailJob < Mosquito::QueuedJob
 end
 ```
 
-## Default Value
+## Default Value Parameters
 
-Optionally a job parameter can have a default value. The generated constructor will take that value as a default as well:
+Optionally a job parameter can have a default value. The generated constructor will take that value as a default as well. Take care to follow the usual semantics for default value parameters on a method. Required parameters should be first, followed by optional parameters.
 
 ```crystal
 class SendEmailJob < Mosquito::QueuedJob
@@ -27,7 +27,7 @@ end
 
 Parameter values are stored in instance variables of the same name, as with the [Object#parameter](https://crystal-lang.org/api/0.35.1/Object.html#property(*names,&block)-macro) macro.
 
-### Caveats
+## Caveats
 
 Be careful when adding parameters to a Job definition when jobs are already running in production. Tasks which are stored for later execution in redis will fail because the parameters don't all exist in the serialized task. Consider this contrived example:
 
