@@ -12,6 +12,8 @@ class SendEmailJob < Mosquito::QueuedJob
 end
 ```
 
+## Default Value
+
 Optionally a job parameter can have a default value. The generated constructor will take that value as a default as well:
 
 ```crystal
