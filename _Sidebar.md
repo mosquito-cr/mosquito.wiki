@@ -1,20 +1,20 @@
 ## Basics
 
-- [Terminology](wiki/Terminology)
+- [Terminology](/robacarp/mosquito/wiki/Terminology)
 
 ## Use
 
-- [Basics](wiki/Usage:-vanilla-crystal)
-- [With Amber](wiki/Usage:-Amber)
+- [Basics](/robacarp/mosquito/wiki/Usage:-vanilla-crystal)
+- [With Amber](/robacarp/mosquito/wiki/Usage:-Amber)
 
 ## Jobs
 
-- [Periodic Job](wiki/Periodic-Jobs)
-- [Queued Job](/wiki/Queued-jobs)
-- [Job Failures/Retries](wiki/Job-Failures-and-Retries)
-- [Custom Serializers](wiki/Custom-Serializers)
-  - [Serializing for ORMs](wiki/Custom-Serializers#orm-serializers)
+- [Periodic Job](/robacarp/mosquito/wiki/Periodic-Jobs)
+- [Queued Job](/robacarp/mosquito/wiki/Queued-jobs)
+- [Job Failures/Retries](/robacarp/mosquito/wiki/Job-Failures-and-Retries)
+- [Custom Serializers](/robacarp/mosquito/wiki/Custom-Serializers)
+  - [Serializing for ORMs](/robacarp/mosquito/wiki/Custom-Serializers#orm-serializers)
 
 ## Advanced
 
-- [Configuration](wiki/Advanced-Runner-Configuration)
+- [Configuration](/robacarp/mosquito/wiki/Advanced-Runner-Configuration)
