@@ -5,6 +5,7 @@
 ## Use
 
 - [Basics](/robacarp/mosquito/wiki/Usage:-vanilla-crystal)
+- [With Lucky](/robacarp/mosquito/wiki/Usage:-Lucky)
 - [With Amber](/robacarp/mosquito/wiki/Usage:-Amber)
 
 ## Jobs
