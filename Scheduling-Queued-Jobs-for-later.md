@@ -12,7 +12,7 @@ PutsJob.new(message: "ohai background job").enqueue(in: 30.seconds)
 PutsJob.new(message: "ohai background job").enqueue(at: Time.utc(2022, 1, 1, 0, 0,0))
 ```
 
-This delayed execution logic is used to implement the geometric back-off retry strategy.
+This delayed execution logic is used to implement the [geometric back-off retry](/mosquito-cr/mosquito/wiki/Job-Failures-and-Retries) flow.
 
 ### Caveats
 
