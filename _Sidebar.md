@@ -13,7 +13,7 @@
 - [Periodic Job](/mosquito-cr/mosquito/wiki/Periodic-Jobs)
 - [Queued Job](/mosquito-cr/mosquito/wiki/Queued-jobs)
   - [Job Parameters](/mosquito-cr/mosquito/wiki/Job-Parameters)
-  - [Scheduling for later execution](/mosquito-cr/mosquito/wiki/Jobs---scheduling-for-later)
+  - [Scheduling for later execution](/mosquito-cr/mosquito/wiki/Scheduling-Queued-Jobs-for-later)
 - [Job Failures/Retries](/mosquito-cr/mosquito/wiki/Job-Failures-and-Retries)
 
 ## Advanced
